@@ -1,10 +1,11 @@
 /* Service worker for offline play. */
-const CACHE = 'pwa-floating-panda-dream-v3';
+const CACHE = 'pwa-floating-panda-dream-v4';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
   './game.js',
+  './pulse.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
